@@ -51,13 +51,13 @@ Joystick → Arduino (reads analog axes) → Serial tokens (`L/R/U/D`) → C++ g
   <p><em>Hardware schematic of the Arduino Uno and joystick serial controller.</em></p>
 </div>
 
+https://github.com/user-attachments/assets/44720e8a-46a2-410f-a089-b105519870e9
 <div align="center">
-  <video src="docs/MazeRunnerCodeRun.mp4" width="600" controls></video>
-  <p><em>Software Demo: Terminal UI and Game Mechanics in Action</em></p>
+    <p><em>Software Demo: Terminal UI and Game Mechanics in Action</em></p>
 </div>
 
+https://github.com/user-attachments/assets/f634189e-c46a-4029-8d7f-94e827f40a4e
 <div align="center">
-  <video src="docs/MazeRunnerArduinoImplementation.mp4" width="300" controls></video>
   <p><em>Hardware Demo: Controlling the game with the Arduino Joystick</em></p>
 </div>
 
